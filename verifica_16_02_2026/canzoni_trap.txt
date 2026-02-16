@@ -1,0 +1,4 @@
+titolo;autore;data di uscita;punteggio
+il signore delle mosche;kid yugi;2024;10
+ricchi per sempre;sfera ebbasta;2017;8
+lamelo;faneto;2023;9

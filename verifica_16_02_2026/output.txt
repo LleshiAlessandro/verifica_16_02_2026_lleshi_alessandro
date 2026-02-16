@@ -1,0 +1,7 @@
+Punteggio medio delle canzoni: 9.0
+
+Numero di canzoni con punteggio superiore a 8: 5
+Numero di canzoni con punteggio inferiore a 5: 0
+
+La canzone con il punteggio più alto e': il signore delle mosche
+La canzone con il punteggio più basso e': ricchi per sempre
